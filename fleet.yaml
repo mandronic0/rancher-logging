@@ -1,0 +1,3 @@
+defaultNamespace: rancher-logging
+helm:
+  chart: oci://ghcr.io/kube-logging/helm-charts/logging-operator
