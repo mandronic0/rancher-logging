@@ -5,5 +5,5 @@ helm:
   # private + auth
   # chart: oci://harbor-mandronic-harbour.do.support.rancher.space/rancher/logging-operator
   repo: https://charts.rancher.io
-  chart: logging-operator
-  releaseName: logging-operator
+  chart: rancher-logging
+  releaseName: rancher-logging
