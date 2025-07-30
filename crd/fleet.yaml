@@ -1,1 +1,9 @@
-
+defaultNamespace: rancher-logging
+helm:
+  # public no auth
+  # chart: oci://ghcr.io/kube-logging/helm-charts/logging-operator
+  # private + auth
+  # chart: oci://harbor-mandronic-harbour.do.support.rancher.space/rancher/logging-operator
+  repo: https://charts.rancher.io
+  chart: rancher-logging-crd
+  releaseName: rancher-logging-crd
